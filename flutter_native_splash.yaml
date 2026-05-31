@@ -1,0 +1,19 @@
+flutter_native_splash:
+  # Background colour (matches the app's black theme)
+  color: "#000000"
+
+  # Splash image centred on the screen
+  image: assets/images/splash.png
+
+  # Dark status bar icons on Android (false = light icons, fits black bg)
+  android_12:
+    color: "#000000"
+    image: assets/images/splash.png
+    icon_background_color: "#000000"
+
+  # Keep the native splash visible until Flutter is fully ready
+  fullscreen: true
+
+  # iOS-specific
+  color_ios: "#000000"
+  image_ios: assets/images/splash.png
